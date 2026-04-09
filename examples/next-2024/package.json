@@ -14,7 +14,7 @@
     "class-variance-authority": "catalog:",
     "clsx": "catalog:",
     "mermaid": "^10.9.3",
-    "next": "14.2.35",
+    "next": "15.5.14",
     "next-themes": "catalog:",
     "react": "^18.3.1",
     "react-dom": "^18.3.1",
